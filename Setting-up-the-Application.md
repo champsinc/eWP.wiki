@@ -18,5 +18,5 @@ Clone or download the google style guide to your computer. [Google Code Style re
 4. Find the "intellij-java-google-style.xml" file from the Google style guide and select it.
 
 _Note:_
-If you get an error on the lines of SDK license not accepted, then follow this to get the SDK manager working with Java 11: [Stack Overflow for setting up the SDK manager to work with Java 11](https://stackoverflow.com/questions/53076422/getting-android-sdkmanager-to-run-with-java-11).
-After that is done then follow this page to accept the licenses: [Stack Overflow for accepting SDK licenses](https://stackoverflow.com/questions/39760172/you-have-not-accepted-the-license-agreements-of-the-following-sdk-components)
+If you get an error on the lines of SDK license not accepted when running the frontend(React Native), then follow [this](https://stackoverflow.com/questions/53076422/getting-android-sdkmanager-to-run-with-java-11) page to get the SDK manager working with Java 11.
+After that is done then follow [this](https://stackoverflow.com/questions/39760172/you-have-not-accepted-the-license-agreements-of-the-following-sdk-components) page to accept the licenses.
