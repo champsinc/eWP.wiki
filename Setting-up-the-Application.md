@@ -1,8 +1,11 @@
+## Java 11
 Download Oracle/OpenJDK 11. We use Java 11 for our project.
-This article will walk you through the steps for setting up the development environment: [Setup development environment for a React Native application](https://reactnative.dev/docs/environment-setup). Choose React Native CLI quickstart and the appropriate development and target operating systems for the exact steps.
 
+## React Native Development Environment Setup 
+This article will walk you through the steps for setting up the development environment: [Setup development environment for a React Native application](https://reactnative.dev/docs/environment-setup). Choose React Native CLI quickstart and the appropriate development and target operating systems for the exact steps.
 Set up your Android/iOS Device for development from this article: [Running on Device](https://reactnative.dev/docs/running-on-device)
-## Install Android Studio to get the correct SDK for our project
+
+## Install Android Studio to get the right SDK for our project
 This article would be a useful guide for installing Android Studio: [Setup Guide for Android Studio](https://habiletechnologies.com/blog/getting-started-react-native-complete-setup-guide/). Install Android SDK version 28 from the list of available options.
 Then configure the ANDROID_HOME environment variable from here: [Configure ANDROID_HOME env variable](https://reactnative.dev/docs/environment-setup).
 
