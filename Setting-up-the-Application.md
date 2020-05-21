@@ -20,3 +20,10 @@ Clone or download the google style guide to your computer. [Google Code Style re
 2. Navigate to Editor → Code Style → Java.
 3. Click the cogwheel and select Import Scheme → IntelliJ IDEA code style XML.
 4. Find the "intellij-java-google-style.xml" file from the Google style guide and select it.
+
+## Running the Application
+`expo start` - for starting the app in local with al other debugging options and logs.
+
+`expo run web` - for starting the web application
+
+`expo run android` - for starting the app in the device (device needs to be connected and set up using [this](https://reactnative.dev/docs/running-on-device))
