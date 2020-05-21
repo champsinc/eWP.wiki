@@ -13,13 +13,20 @@ Set up your Android/iOS Device for development from this article: [Running on De
 ## Set up code-base
 Clone the repository from [Electronic Work Package](https;//github.com/champsinc/eWP.git). We use VSCode for frontend and IntelliJ IDEA for the backend.
 
-## Enforce Google Code Style
+## Code Styling
+
+### Backend (IntelliJ IDEA)
 We use the Google code style for Java work.
 Clone or download the google style guide to your computer. [Google Code Style repo](https://github.com/google/styleguide)
 1. In Intellij, open preferences.
 2. Navigate to Editor → Code Style → Java.
 3. Click the cogwheel and select Import Scheme → IntelliJ IDEA code style XML.
 4. Find the "intellij-java-google-style.xml" file from the Google style guide and select it.
+
+### Frontend (VSCode)
+1. Set up Auto Format on save. Navigate to File → Preferences → Settings.
+2. Search for "Auto Format on Save".
+3. Check the checkbox.
 
 ## Running the Application
 `expo start` - for starting the app in local with al other debugging options and logs.
