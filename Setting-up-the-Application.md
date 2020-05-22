@@ -31,6 +31,6 @@ Clone or download the google style guide to your computer. [Google Code Style Re
 ## Running the Application
 `expo start` - for starting the app in local with all other debugging options and logs.
 
-`expo run web` - for starting the web application
+`expo run --web` - for starting the web application
 
-`expo run android` - for starting the app in the device (device needs to be connected and set up using [this](https://reactnative.dev/docs/running-on-device))
+`expo run --android` - for starting the app in the device (device needs to be connected and set up using [this](https://reactnative.dev/docs/running-on-device))
