@@ -11,13 +11,13 @@ Download the expo client application on your mobile device from the Play Store/A
 Set up your Android/iOS Device for development from this article: [Running on Device](https://reactnative.dev/docs/running-on-device)
 
 ## Set up code-base
-Clone the repository from [Electronic Work Package](https;//github.com/champsinc/eWP.git). We use VSCode for frontend and IntelliJ IDEA for the backend.
+Clone the repository from [Electronic Work Package](https://github.com/champsinc/eWP). We use VSCode for frontend and IntelliJ IDEA for the backend.
 
 ## Code Styling
 
 ### Backend (IntelliJ IDEA)
 We use the Google code style for Java work.
-Clone or download the google style guide to your computer. [Google Code Style repo](https://github.com/google/styleguide)
+Clone or download the google style guide to your computer. [Google Code Style Repo](https://github.com/google/styleguide)
 1. In Intellij, open preferences.
 2. Navigate to Editor → Code Style → Java.
 3. Click the cogwheel and select Import Scheme → IntelliJ IDEA code style XML.
@@ -29,7 +29,7 @@ Clone or download the google style guide to your computer. [Google Code Style re
 3. Check the checkbox.
 
 ## Running the Application
-`expo start` - for starting the app in local with al other debugging options and logs.
+`expo start` - for starting the app in local with all other debugging options and logs.
 
 `expo run web` - for starting the web application
 
