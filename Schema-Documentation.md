@@ -5,7 +5,7 @@ The first level of hierarchy is the work package. In a work package, there can b
 
 ### Field Types
 A subsection can have various types of fields with different options according to field type :
-#### 1. Text/Number
+#### 1. Text/Number/Date
 When text type is specified, only single key-value pair can be present denoting the textual data for example, title: "fix water system".
 ##### Allowed keys: editable, required
 
@@ -14,12 +14,12 @@ When file type is specified, only single key-value pair can be present denoting 
 ##### Allowed keys: editable, due_date, notes, required
 
 #### 3. Checkbox
-When element type is a checkbox, single list of items need to be specified. For each item, checked or unchecked value should be provided using true or false. By default, this field is editable.
-##### Allowed keys: special identifier, color, required
+When element type is a checkbox, single list of items need to be specified. For each item, checked or unchecked value should be provided using keywords checked/unchecked. By default, this field is editable.
+##### Allowed keys: special identifier, required
 
 #### 4. Select-box/Multi-select
 When this type is specified, single list of items need to be specified. From the list depending on single/multi select, selected items need to be specified using true/false. By default, this field is editable.
-##### Allowed keys: special identifier, color, required
+##### Allowed keys: special identifier, required
 
 ### Unique keys
 Unique keys are extra custom keys which can be accessed based on file type.
@@ -39,135 +39,154 @@ This field should be used only with file types to have an option of adding notes
 This field can be used for any field type to denote if its required to be filled/present
 ##### Values can be : true, false
 
-#### 5. special identifier
-This field is used to add special properties such as color to a field type.
-##### Values can be : true, false
-
-#### 6. color
-This field is only accessible when special identifier is true. It is used to give a different color to a particular field type.
-##### Values can be : Any color name
+#### 5. special-identifier
+This field is used to give color to a particular field/subsection
+##### Values can be : any color name
 
 ## Sample Schema
 ```json
 {
-    "work package": {
+    "work package": [
+      {
+        "type": "section",
         "general": [
-            {
-                "Work Order Info Details": [
-                    {
-                        "type": "number",
-                        "Work Order Id": 12,
-                        "editable": false
-                    },
-                    {
-                        "type": "text",
-                        "Title": "Fix water system",
-                        "editable": false
-                    },
-                    {
-                        "type": "text",
-                        "Description": "Lorem Ipsum ...",
-                        "editable": false
-                    }
-                ]
-            },
-            {
-                "Work Order Time Line Details": [
-                    {
-                        "type": "text",
-                        "order date": "23rd May, 2020",
-                        "editable": false
-                    },
-                    {
-                        "type": "text",
-                        "Expected Date of Delivery": "2nd June 2020",
-                        "editable": false
-                    }
-                ]
-            }
-        ],
-        "attachments": [
-            {
-                "General Info Documents": [
-                    {
-                        "type": "file",
-                        "Details Part 1": "http://google.com",
-                        "due_date": "25th May, 2020",
-                        "editable": true,
-                        "notes": true,
-                        "required": true
-                    },
-                    {
-                        "type": "file",
-                        "Details Part 2": "http://yahoo.com",
-                        "due_date": "26th May, 2020",
-                        "editable": true
-                    },
-                    {
-                        "type": "file",
-                        "Details Part 3": "http://youtube.com",
-                        "editable": false,
-                        "notes": true
-                    }
-                ]
-            },
-            {
-                "Equipment Related Documents": [
-                    {
-                        "type": "file",
-                        "Equipment Doc A": "http://amazon.com/computer",
-                        "editable": false,
-                        "required": true
-                    },
-                    {
-                        "type": "file",
-                        "Equipment Doc B": "http://bestbuy.com/wire",
-                        "editable": false,
-                        "notes": true
-                    }
-                ]
-            }
-        ],
-        "purchase items list": [
-            {
-                "type": "checkbox",
-                "Plumbing list": [
-                    {
-                        "Item 1": false
-                    },
-                    {
-                        "Item 2": false
-                    },
-                    {
-                        "Item 3": true
-                    }
-                ],
-                "Special Identifier": true,
-                "Color": "Red"
-            },
-            {
-                "type": "checkbox",
-                "Other list": [
-                    {
-                        "Item 1": false
-                    },
-                    {
-                        "Item 2": true
-                    }
-                ],
-                "Special Identifier": true,
-                "Color": "Blue"
-            },
-            {
-                "type": "selectbox",
-                "Permission List": [
-                    {
-                        "Allowed": true
-                    },
-                    "Not Allowed",
-                    "Not appropriate"
-                ]
-            }
+          {
+            "type": "sub-section",
+            "Work Order Info Details": [
+              {
+                "type": "number",
+                "Work Order Id": 12,
+                "editable": false
+              },
+              {
+                "type": "text",
+                "Title": "Fix water system",
+                "editable": false
+              },
+              {
+                "type": "text",
+                "Description": "Lorem Ipsum ...",
+                "editable": false
+              }
+            ]
+          },
+          {
+            "type": "sub-section",
+            "Work Order Time Line Details": [
+              {
+                "type": "date",
+                "order date": "23rd May, 2020",
+                "editable": false
+              },
+              {
+                "type": "date",
+                "Expected Date of Delivery": "2nd June 2020",
+                "editable": false
+              }
+            ]
+          }
         ]
-    }
+      },
+      {
+        "type": "section",
+        "attachments": [
+          {
+            "type": "sub-section",
+            "General Info Documents": [
+              {
+                "type": "file",
+                "Details Part 1": "http://google.com",
+                "due_date": "25th May, 2020",
+                "editable": true,
+                "notes": true,
+                "required": true
+              },
+              {
+                "type": "file",
+                "Details Part 2": "http://yahoo.com",
+                "due_date": "26th May, 2020",
+                "editable": true
+              },
+              {
+                "type": "file",
+                "Details Part 3": "http://youtube.com",
+                "editable": false,
+                "notes": true
+              }
+            ]
+          },
+          {
+            "type": "sub-section",
+            "Equipment Related Documents": [
+              {
+                "type": "file",
+                "Equipment Doc A": "http://amazon.com/computer",
+                "editable": false,
+                "required": true
+              },
+              {
+                "type": "file",
+                "Equipment Doc B": "http://bestbuy.com/wire",
+                "editable": false,
+                "notes": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "purchase items list": [
+          {
+            "type": "checkbox",
+            "Plumbing list": [
+              {
+                "Item 1": "unchecked",
+                "type": "text"
+              },
+              {
+                "Item 2": "unchecked",
+                "type": "text"
+              },
+              {
+                "Item 3": "checked",
+                "type": "text"
+              }
+            ],
+            "Special Identifier": "red"
+          },
+          {
+            "type": "checkbox",
+            "Other list": [
+              {
+                "Item 1": "unchecked",
+                "type": "text"
+              },
+              {
+                "Item 2": "checked",
+                "type": "text"
+              }
+            ],
+            "Special Identifier": "blue"
+          },
+          {
+            "type": "selectbox",
+            "Permission List": [
+              {
+                "Allowed": "selected",
+                "type": "text"
+              },
+              {
+                "Not Allowed": "not-selected",
+                "type": "text"
+              },
+              {
+                "Not applicable": "not-selected",
+                "type": "text"
+              }
+            ]
+          }
+        ]
+      }
+    ]
 }
