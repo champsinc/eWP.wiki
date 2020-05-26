@@ -24,9 +24,11 @@ Clone or download the google style guide to your computer. [Google Code Style Re
 4. Find the "intellij-java-google-style.xml" file from the Google style guide and select it.
 
 ### Frontend (VSCode)
-1. Set up Auto Format on save. Navigate to File → Preferences → Settings.
-2. Search for "Auto Format on Save".
-3. Check the checkbox.
+1. Open "Extensions" from File → Preferences → Extensions.
+2. Search for "Prettier - Code Formatter", and install the extension. 
+2. Set up Auto Format on save. Navigate to File → Preferences → Settings.
+3. Search for "Auto Format on Save".
+4. Check the checkbox.
 
 ## Running the Application
 `npm start` - for starting the app in local with all other debugging options and logs.
