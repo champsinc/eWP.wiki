@@ -46,12 +46,12 @@ This field is used to give color to a particular field/subsection
 ## Sample Schema
 ```json
 {
-    "work package": [
+    "work_package": [
       {
         "type": "section",
         "general": [
           {
-            "type": "sub-section",
+            "type": "sub_section",
             "Work Order Info Details": [
               {
                 "type": "number",
@@ -71,7 +71,7 @@ This field is used to give color to a particular field/subsection
             ]
           },
           {
-            "type": "sub-section",
+            "type": "sub_section",
             "Work Order Time Line Details": [
               {
                 "type": "date",
@@ -91,7 +91,7 @@ This field is used to give color to a particular field/subsection
         "type": "section",
         "attachments": [
           {
-            "type": "sub-section",
+            "type": "sub_section",
             "General Info Documents": [
               {
                 "type": "file",
@@ -116,7 +116,7 @@ This field is used to give color to a particular field/subsection
             ]
           },
           {
-            "type": "sub-section",
+            "type": "sub_section",
             "Equipment Related Documents": [
               {
                 "type": "file",
@@ -138,51 +138,51 @@ This field is used to give color to a particular field/subsection
         "type": "section",
         "purchase items list": [
           {
-            "type": "checkbox",
+            "type": "sub_section",
             "Plumbing list": [
               {
                 "Item 1": "unchecked",
-                "type": "text"
+                "type": "checkitem"
               },
               {
                 "Item 2": "unchecked",
-                "type": "text"
+                "type": "checkitem"
               },
               {
                 "Item 3": "checked",
-                "type": "text"
+                "type": "checkitem"
               }
             ],
             "Special Identifier": "red"
           },
           {
-            "type": "checkbox",
+            "type": "sub_section",
             "Other list": [
               {
                 "Item 1": "unchecked",
-                "type": "text"
+                "type": "checkitem"
               },
               {
                 "Item 2": "checked",
-                "type": "text"
+                "type": "checkitem"
               }
             ],
             "Special Identifier": "blue"
           },
           {
-            "type": "selectbox",
+            "type": "sub_section",
             "Permission List": [
               {
                 "Allowed": "selected",
-                "type": "text"
+                "type": "selectitem"
               },
               {
                 "Not Allowed": "not-selected",
-                "type": "text"
+                "type": "selectitem"
               },
               {
                 "Not applicable": "not-selected",
-                "type": "text"
+                "type": "selectitem"
               }
             ]
           }
