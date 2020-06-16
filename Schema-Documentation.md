@@ -46,147 +46,152 @@ This field is used to give color to a particular field/subsection
 ## Sample Schema
 ```json
 {
-    "work_package": [
-      {
-        "type": "section",
-        "general": [
-          {
-            "type": "sub_section",
-            "Work Order Info Details": [
-              {
-                "type": "number",
-                "Work Order Id": 12,
-                "editable": false
-              },
-              {
-                "type": "text",
-                "Title": "Fix water system",
-                "editable": false
-              },
-              {
-                "type": "text",
-                "Description": "Lorem Ipsum ...",
-                "editable": false
-              }
-            ]
-          },
-          {
-            "type": "sub_section",
-            "Work Order Time Line Details": [
-              {
-                "type": "date",
-                "order date": "23rd May, 2020",
-                "editable": false
-              },
-              {
-                "type": "date",
-                "Expected Date of Delivery": "2nd June 2020",
-                "editable": false
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "attachments": [
-          {
-            "type": "sub_section",
-            "General Info Documents": [
-              {
-                "type": "file",
-                "Details Part 1": "http://google.com",
-                "due_date": "25th May, 2020",
-                "editable": true,
-                "notes": true,
-                "required": true
-              },
-              {
-                "type": "file",
-                "Details Part 2": "http://yahoo.com",
-                "due_date": "26th May, 2020",
-                "editable": true
-              },
-              {
-                "type": "file",
-                "Details Part 3": "http://youtube.com",
-                "editable": false,
-                "notes": true
-              }
-            ]
-          },
-          {
-            "type": "sub_section",
-            "Equipment Related Documents": [
-              {
-                "type": "file",
-                "Equipment Doc A": "http://amazon.com/computer",
-                "editable": false,
-                "required": true
-              },
-              {
-                "type": "file",
-                "Equipment Doc B": "http://bestbuy.com/wire",
-                "editable": false,
-                "notes": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "purchase items list": [
-          {
-            "type": "sub_section",
-            "Plumbing list": [
-              {
-                "Item 1": "unchecked",
-                "type": "checkitem"
-              },
-              {
-                "Item 2": "unchecked",
-                "type": "checkitem"
-              },
-              {
-                "Item 3": "checked",
-                "type": "checkitem"
-              }
-            ],
-            "Special Identifier": "red"
-          },
-          {
-            "type": "sub_section",
-            "Other list": [
-              {
-                "Item 1": "unchecked",
-                "type": "checkitem"
-              },
-              {
-                "Item 2": "checked",
-                "type": "checkitem"
-              }
-            ],
-            "Special Identifier": "blue"
-          },
-          {
-            "type": "sub_section",
-            "Permission List": [
-              {
-                "Allowed": "selected",
-                "type": "selectitem"
-              },
-              {
-                "Not Allowed": "not-selected",
-                "type": "selectitem"
-              },
-              {
-                "Not applicable": "not-selected",
-                "type": "selectitem"
-              }
-            ]
-          }
-        ]
-      }
-    ]
+  "work_package": [
+    {
+      "type": "section",
+      "general": [
+        {
+          "type": "sub_section",
+          "Work Order Info Details": [
+            {
+              "type": "number",
+              "Work Order Id": 12,
+              "editable": false
+            },
+            {
+              "type": "text",
+              "Title": "Fix water system",
+              "editable": false
+            },
+            {
+              "type": "text",
+              "Description": "Lorem Ipsum ...",
+              "editable": false
+            }
+          ]
+        },
+        {
+          "type": "sub_section",
+          "Work Order Time Line Details": [
+            {
+              "type": "date",
+              "order date": "23rd May, 2020",
+              "editable": false
+            },
+            {
+              "type": "date",
+              "Expected Date of Delivery": "2nd June 2020",
+              "editable": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "attachments": [
+        {
+          "type": "sub_section",
+          "General Info Documents": [
+            {
+              "type": "file",
+              "Details Part 1": "http://google.com",
+              "due_date": "25th May, 2020",
+              "editable": true,
+              "notes": true,
+              "required": true
+            },
+            {
+              "type": "file",
+              "Details Part 2": "http://yahoo.com",
+              "due_date": "26th May, 2020",
+              "editable": true
+            },
+            {
+              "type": "file",
+              "Details Part 3": "http://youtube.com",
+              "editable": false,
+              "notes": true
+            }
+          ]
+        },
+        {
+          "type": "sub_section",
+          "Equipment Related Documents": [
+            {
+              "type": "file",
+              "Equipment Doc A": "http://amazon.com/computer",
+              "editable": false,
+              "required": true
+            },
+            {
+              "type": "file",
+              "Equipment Doc B": "http://bestbuy.com/wire",
+              "editable": false,
+              "notes": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "purchase items list": [
+        {
+          "type": "sub_section",
+          "Plumbing list": [
+            {
+              "Item 1": "unchecked",
+              "type": "checkitem"
+            },
+            {
+              "Item 2": "unchecked",
+              "type": "checkitem"
+            },
+            {
+              "Item 3": "checked",
+              "type": "checkitem"
+            }
+          ],
+          "Special Identifier": "red"
+        },
+        {
+          "type": "sub_section",
+          "Other list": [
+            {
+              "Item 1": "unchecked",
+              "type": "checkitem"
+            },
+            {
+              "Item 2": "checked",
+              "type": "checkitem"
+            }
+          ],
+          "Special Identifier": "blue"
+        },
+        {
+          "type": "sub_section",
+          "Permission List": [
+            {
+              "type": "selectbox",
+              "fruits": [
+                {
+                  "Allowed": "selected",
+                  "type": "selectitem"
+                },
+                {
+                  "Not Allowed": "not-selected",
+                  "type": "selectitem"
+                },
+                {
+                  "Not applicable": "not-selected",
+                  "type": "selectitem"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
