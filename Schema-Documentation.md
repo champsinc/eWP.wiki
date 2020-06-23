@@ -1,13 +1,13 @@
 ## Schema Rules
 Every work package has a defined schema.
 
-The first level of hierarchy is the work package. In a work package, there can be multiple sections for example: general, equipment, purchase list etc. Every section can have multiple subsections depending on the client needs.
+The first level of hierarchy is the work package. In a work package, there can be multiple sections for example: general, equipment, purchase list etc. Every section can have multiple subsections depending on the client needs. Work package also need to have a user and status field indicating which user has created the work package and the status of it.
 
 ### Field Types
 A subsection can have various types of fields with different options according to field type :
 #### 1. Text/Number/Date
 When text type is specified, only single key-value pair can be present denoting the textual data for example, title: "fix water system".
-##### Allowed keys: editable, required
+##### Allowed keys: editable, required, notes
 
 #### 2. File
 When file type is specified, only single key-value pair can be present denoting the name of the file and the link to access the file.
@@ -75,12 +75,12 @@ This field is used to give color to a particular field/subsection
           "Work Order Time Line Details": [
             {
               "type": "date",
-              "order date": "23rd May, 2020",
+              "order date": "05/23/2020",
               "editable": false
             },
             {
               "type": "date",
-              "Expected Date of Delivery": "2nd June 2020",
+              "Expected Date of Delivery": "06/03/2020",
               "editable": false
             }
           ]
@@ -95,21 +95,21 @@ This field is used to give color to a particular field/subsection
           "General Info Documents": [
             {
               "type": "file",
-              "Details Part 1": "http://google.com",
-              "due_date": "25th May, 2020",
+              "Details Part 1": "https://via.placeholder.com/150",
+              "due_date": "05/25/2020",
               "editable": true,
               "notes": true,
               "required": true
             },
             {
               "type": "file",
-              "Details Part 2": "http://yahoo.com",
-              "due_date": "26th May, 2020",
+              "Details Part 2": "https://via.placeholder.com/150",
+              "due_date": "05/26/2020",
               "editable": true
             },
             {
               "type": "file",
-              "Details Part 3": "http://youtube.com",
+              "Details Part 3": "https://via.placeholder.com/150",
               "editable": false,
               "notes": true
             }
@@ -120,13 +120,13 @@ This field is used to give color to a particular field/subsection
           "Equipment Related Documents": [
             {
               "type": "file",
-              "Equipment Doc A": "http://amazon.com/computer",
+              "Equipment Doc A": "https://via.placeholder.com/150",
               "editable": false,
               "required": true
             },
             {
               "type": "file",
-              "Equipment Doc B": "http://bestbuy.com/wire",
+              "Equipment Doc B": "https://via.placeholder.com/150",
               "editable": false,
               "notes": true
             }
@@ -153,7 +153,7 @@ This field is used to give color to a particular field/subsection
               "type": "checkitem"
             }
           ],
-          "Special Identifier": "red"
+          "special_identifier": true
         },
         {
           "type": "sub_section",
@@ -167,7 +167,7 @@ This field is used to give color to a particular field/subsection
               "type": "checkitem"
             }
           ],
-          "Special Identifier": "blue"
+          "special_identifier": true
         },
         {
           "type": "sub_section",
@@ -193,5 +193,8 @@ This field is used to give color to a particular field/subsection
         }
       ]
     }
-  ]
+  ],
+  "user": "clee@gmail.com",
+  "title": "New Work package",
+  "status": 1
 }
